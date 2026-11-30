@@ -32,10 +32,6 @@ public class TISManterUserCRUDTests {
     @MockitoBean
     private TokenService tokenService;
 
-    @BeforeEach
-    void setup() {
-        usersRepository.deleteAll();
-    }
 
     @Test
     void ct01_quando_informacoes_validas_cadastro_com_sucesso() {

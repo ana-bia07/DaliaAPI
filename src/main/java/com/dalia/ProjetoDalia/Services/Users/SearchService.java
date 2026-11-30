@@ -79,7 +79,6 @@ public class SearchService implements ISearchService {
         ));
     }
 
-
     @Override
     public boolean deleteSearch(String idUsers) {
         Optional<Users> userOpt = usersRepository.findById(idUsers);
